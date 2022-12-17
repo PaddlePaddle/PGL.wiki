@@ -1,6 +1,6 @@
 # PGL
 
-## PGLBox
+## PGLBox 使用指南
 
 ### 常见问题
 
